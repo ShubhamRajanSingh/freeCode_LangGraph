@@ -1,6 +1,9 @@
 # LangGraph Complete Course Implementation 🚀
 
 This repository contains the complete code implementation of the "LangGraph Complete Course for Beginners" by **LangChain**, adapted to run entirely with **locally hosted Large Language Models (LLMs)** using **Ollama**.
+### Tutorial
+
+[![Watch the video](https://img.youtube.com/vi/jGg_1h0qzaM/0.jpg)](https://www.youtube.com/watch?v=jGg_1h0qzaM)
 
 ## 💻 Local Model and Hardware Configuration
 
@@ -31,3 +34,4 @@ ollama pull qwen3-embedding:0.6b
 ```
 
 **Note:** Ensure the Ollama server is running in the background before executing any Python code.
+
